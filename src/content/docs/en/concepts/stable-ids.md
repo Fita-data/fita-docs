@@ -40,7 +40,7 @@ A rejected review or a stricter rule can split a golden record. The part with mo
 
 ## In dbt and other systems
 
-`fita export --format dbt` writes the table `master_redirect` with every retired id and the id that replaced it. Join on it to keep old references working, as the [dbt guide](/fita-docs/en/guides/dbt/) shows.
+`fita export --format dbt` writes the table `master_redirect` with every retired id and the id that replaced it. Join on it to keep old references working, as the [dbt guide](/en/guides/dbt/) shows.
 
 ## Where they are kept
 

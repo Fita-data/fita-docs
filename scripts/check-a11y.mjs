@@ -14,7 +14,7 @@ import { chromium } from 'playwright';
 
 const site = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(site, 'dist');
-const base = '/fita-docs';
+const base = '';
 const axe = readFileSync(createRequire(import.meta.url).resolve('axe-core/axe.min.js'), 'utf8');
 
 const TYPES = {
@@ -35,7 +35,7 @@ function pages(dir) {
 	});
 }
 
-// The site as GitHub Pages serves it, under its base path.
+// The site as GitHub Pages serves it, at the root of its domain.
 const server = createServer((request, response) => {
 	const url = decodeURIComponent(new URL(request.url, 'http://x').pathname);
 	let path = join(dist, url.startsWith(base) ? url.slice(base.length) : url);

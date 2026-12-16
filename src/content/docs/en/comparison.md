@@ -26,7 +26,7 @@ Entity resolution has good open source tools. They make different bets; this pag
 - You need to link hundreds of millions of records on Spark or a cloud warehouse.
 - Your data is people (names, dates of birth, addresses) in a country fita has no pack for.
 
-In [fita-bench](/fita-docs/en/benchmarks/), Splink with a tutorial setup finds more true pairs on the small dataset than fita without review, and joins look-alike companies fita keeps apart.
+In [fita-bench](/en/benchmarks/), Splink with a tutorial setup finds more true pairs on the small dataset than fita without review, and joins look-alike companies fita keeps apart.
 
 ## Choose Zingg or dedupe when
 
@@ -38,7 +38,7 @@ In [fita-bench](/fita-docs/en/benchmarks/), Splink with a tutorial setup finds m
 - You need workflows with approvals across departments, hierarchies of companies, write-back to source systems, and a web interface for data stewards today.
 - You need a vendor's support contract and certifications.
 
-fita plans some of this (see the [roadmap](/fita-docs/en/roadmap/)), but 0.1 is a command line tool.
+fita plans some of this (see the [roadmap](/en/roadmap/)), but 0.1 is a command line tool.
 
 ## Choose fita when
 

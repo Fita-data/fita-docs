@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/Fita-data/fita-docs/actions/workflows/ci.yml/badge.svg)](https://github.com/Fita-data/fita-docs/actions) [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 
-Source of the [fita](https://github.com/Fita-data/fita) documentation site, in English and Spanish, published at https://fita-data.github.io/fita-docs/.
+Source of the [fita](https://github.com/Fita-data/fita) documentation site, in English and Spanish, published at https://docs.gathered.so/.
 
 Built with Astro Starlight from Markdown. The reference pages are generated from the fita repository and a fita binary, never written by hand.
 

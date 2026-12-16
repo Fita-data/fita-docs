@@ -32,7 +32,7 @@ fita diagnose [OPTIONS] <DOMAIN>
 | `--lang <LANG>` | Language of the report. By default Spanish when LANG starts with es, else English. One of `en`, `es`. |
 | `--top <N>` | Examples kept per finding. Default: `20`. |
 
-The [global options](/fita-docs/en/reference/cli/#global-options) work with every command.
+The [global options](/en/reference/cli/#global-options) work with every command.
 
 ## Examples
 

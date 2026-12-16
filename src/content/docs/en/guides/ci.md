@@ -13,7 +13,7 @@ A fita project is a folder of YAML files, so it belongs in git, and every change
 - `fita run <domain> --fail-on <what>` runs the domain and exits with status 3 when the run leaves something to look at: `review` (pairs waiting for a person), `warnings` (values a pack found wrong) or `conflicts` (merge rules a `never_merge` rule disagreed with). Repeat it for several.
 - `fita diagnose <domain> --fail-on critical` exits with status 3 on a critical finding, such as a golden record with two valid tax ids or a placeholder tax id. `--fail-on warning` also fails on warnings.
 
-Exit status 1 is an error while running, such as a source that cannot be read. Every status is in the [commands reference](/fita-docs/en/reference/cli/#exit-status).
+Exit status 1 is an error while running, such as a source that cannot be read. Every status is in the [commands reference](/en/reference/cli/#exit-status).
 
 ## A workflow
 
@@ -62,4 +62,4 @@ Secrets, such as a database password, go in the repository's secrets and reach f
 
 ## Reviewing decisions in pull requests
 
-Reviewers commit `decisions/<domain>.yaml` like any other file. The workflow above runs the domain with their decisions, so a decision that contradicts another one fails the build before it is merged. See [reviewing](/fita-docs/en/guides/reviewing/#reviewing-in-a-team).
+Reviewers commit `decisions/<domain>.yaml` like any other file. The workflow above runs the domain with their decisions, so a decision that contradicts another one fails the build before it is merged. See [reviewing](/en/guides/reviewing/#reviewing-in-a-team).

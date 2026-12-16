@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-The demo is a small project that comes inside fita: invented customers of a Spanish company, in a billing system and a CRM. You will build one [golden record](/fita-docs/en/concepts/golden-record/) per customer, ask why it has each value, and export the result.
+The demo is a small project that comes inside fita: invented customers of a Spanish company, in a billing system and a CRM. You will build one [golden record](/en/concepts/golden-record/) per customer, ask why it has each value, and export the result.
 
 ## Create the demo
 
@@ -86,7 +86,7 @@ Links:
     valid(tax_id): A00007294 valid, A00007294 valid ✓
 ```
 
-Every value says which record it came from and which strategy chose it, and every link says which rule made it and what each condition saw. [Explainability](/fita-docs/en/concepts/explainability/) has more.
+Every value says which record it came from and which strategy chose it, and every link says which rule made it and what each condition saw. [Explainability](/en/concepts/explainability/) has more.
 
 ## Export and report
 
@@ -114,5 +114,5 @@ cus_00002,A00001370,PANADERIA PENALISA SA,administracion@penalisa1.example,+3461
 
 ## Next
 
-- [Use your own data](/fita-docs/en/getting-started/your-data/): an Excel sheet and a CSV file, from scratch.
-- [How matching works](/fita-docs/en/concepts/how-matching-works/): what happened between reading and the golden records.
+- [Use your own data](/en/getting-started/your-data/): an Excel sheet and a CSV file, from scratch.
+- [How matching works](/en/concepts/how-matching-works/): what happened between reading and the golden records.

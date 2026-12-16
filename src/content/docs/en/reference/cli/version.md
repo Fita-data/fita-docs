@@ -14,7 +14,7 @@ Print the version of fita, its build and its bundled packs
 fita version [OPTIONS]
 ```
 
-The [global options](/fita-docs/en/reference/cli/#global-options) work with every command.
+The [global options](/en/reference/cli/#global-options) work with every command.
 
 ## Examples
 

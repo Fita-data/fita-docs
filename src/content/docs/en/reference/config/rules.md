@@ -35,7 +35,7 @@ survivorship:
   email: [most_recent, most_frequent]
 ```
 
-The conditions are in [rule functions](/fita-docs/en/reference/rule-functions/), the strategies in [survivorship](/fita-docs/en/guides/survivorship/).
+The conditions are in [rule functions](/en/reference/rule-functions/), the strategies in [survivorship](/en/guides/survivorship/).
 <!-- /examples -->
 
 ## Keys

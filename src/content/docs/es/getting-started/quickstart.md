@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-El demo es un proyecto pequeño que viene dentro de fita: clientes inventados de una empresa española, en un sistema de facturación y en un CRM. Vas a construir un [golden record](/fita-docs/es/concepts/golden-record/) por cliente, preguntar por qué tiene cada valor y exportar el resultado.
+El demo es un proyecto pequeño que viene dentro de fita: clientes inventados de una empresa española, en un sistema de facturación y en un CRM. Vas a construir un [golden record](/es/concepts/golden-record/) por cliente, preguntar por qué tiene cada valor y exportar el resultado.
 
 ## Crea el demo
 
@@ -86,7 +86,7 @@ Links:
     valid(tax_id): A00007294 valid, A00007294 valid ✓
 ```
 
-Cada valor dice de qué registro viene y qué estrategia lo eligió, y cada enlace dice qué regla lo hizo y qué vio cada condición. Hay más en [explicabilidad](/fita-docs/es/concepts/explainability/).
+Cada valor dice de qué registro viene y qué estrategia lo eligió, y cada enlace dice qué regla lo hizo y qué vio cada condición. Hay más en [explicabilidad](/es/concepts/explainability/).
 
 ## Exporta y genera el informe
 
@@ -114,5 +114,5 @@ cus_00002,A00001370,PANADERIA PENALISA SA,administracion@penalisa1.example,+3461
 
 ## Siguiente paso
 
-- [Usa tus datos](/fita-docs/es/getting-started/your-data/): una hoja de Excel y un CSV, desde cero.
-- [Cómo funciona el emparejamiento](/fita-docs/es/concepts/how-matching-works/): qué pasa entre leer y los golden records.
+- [Usa tus datos](/es/getting-started/your-data/): una hoja de Excel y un CSV, desde cero.
+- [Cómo funciona el emparejamiento](/es/concepts/how-matching-works/): qué pasa entre leer y los golden records.

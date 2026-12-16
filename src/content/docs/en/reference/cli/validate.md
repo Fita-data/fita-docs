@@ -20,7 +20,7 @@ fita validate [OPTIONS]
 |---|---|
 | `--offline` | Do not open the sources or connect to databases; a variable not set is then a warning. |
 
-The [global options](/fita-docs/en/reference/cli/#global-options) work with every command.
+The [global options](/en/reference/cli/#global-options) work with every command.
 
 ## Examples
 

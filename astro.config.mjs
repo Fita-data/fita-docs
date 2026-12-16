@@ -3,13 +3,12 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import starlightLinksValidator from 'starlight-links-validator';
 
-// The site lives at https://fita-data.github.io/fita-docs/. With a custom
-// domain, change `site` and `base` here.
+// The site lives at https://docs.gathered.so/, served by GitHub Pages with a
+// custom domain (Settings → Pages). To move it, change `site` here.
 export default defineConfig({
-	site: 'https://fita-data.github.io',
-	base: '/fita-docs',
+	site: 'https://docs.gathered.so',
 	redirects: {
-		'/': '/fita-docs/en/',
+		'/': '/en/',
 	},
 	integrations: [
 		starlight({

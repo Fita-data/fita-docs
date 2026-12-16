@@ -32,7 +32,7 @@ fita init [OPTIONS] <DIR>
 | `--yes` | Use the suggested mapping without asking. |
 | `--no-copy` | Read the files of --from where they are instead of copying them into data/. |
 
-The [global options](/fita-docs/en/reference/cli/#global-options) work with every command.
+The [global options](/en/reference/cli/#global-options) work with every command.
 
 ## Examples
 

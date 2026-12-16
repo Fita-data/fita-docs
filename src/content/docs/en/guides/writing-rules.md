@@ -42,7 +42,7 @@ Read them as sentences. A rule holds when every condition in `when` holds for th
 
 ## Conditions
 
-The [rule functions](/fita-docs/en/reference/rule-functions/) reference lists all twelve. The ones you will use most:
+The [rule functions](/en/reference/rule-functions/) reference lists all twelve. The ones you will use most:
 
 | Condition | Holds when | Use it for |
 | --- | --- | --- |
@@ -93,7 +93,7 @@ fita explain customers --left clientes/C0001 --right crm_export/CRM-109
 After changing a rule, run again and compare:
 
 - `fita run` says how many links each rule made, and how many golden records came out.
-- `fita diagnose` shows pairs left for review, golden records with two valid tax ids (`D_CONFLICTS`, which should be 0) and identifiers shared by different companies. See the [data quality report](/fita-docs/en/guides/data-quality-report/).
+- `fita diagnose` shows pairs left for review, golden records with two valid tax ids (`D_CONFLICTS`, which should be 0) and identifiers shared by different companies. See the [data quality report](/en/guides/data-quality-report/).
 - `fita review list` shows what you are leaving to people. If it is long, your review rules are too loose.
 
 To measure precision and recall, you need data where the truth is known. [fita-bench](https://github.com/Fita-data/fita-bench) generates it, with the traps real data has, and scores any set of rules against it:
@@ -102,7 +102,7 @@ To measure precision and recall, you need data where the truth is known. [fita-b
 cargo run --release -p fita-bench-run -- run --dataset small --fita "$(command -v fita)"
 ```
 
-Copy your rules into `projects/default/rules.yaml` of fita-bench to score them. See [benchmarks](/fita-docs/en/benchmarks/).
+Copy your rules into `projects/default/rules.yaml` of fita-bench to score them. See [benchmarks](/en/benchmarks/).
 
 ## Several conditions of the same kind
 

@@ -30,7 +30,7 @@ fita export [OPTIONS] --format <FORMAT> <DOMAIN>
 | `--mask-personal` | Mask the values of personal attributes, such as a***@e***.example, to share the file. |
 | `--csv` | With --format dbt, also write each table as CSV, to load it into a database. |
 
-The [global options](/fita-docs/en/reference/cli/#global-options) work with every command.
+The [global options](/en/reference/cli/#global-options) work with every command.
 
 ## Examples
 

@@ -8,7 +8,7 @@ editUrl: false
 
 With `--output json`, a command prints one JSON document on stdout and nothing else; messages go to stderr. Every document has `"schema_version": 1` at its root. A later version adds keys to a document with the same `schema_version`, and changes the number only when it removes or renames one, so a script should ignore keys it does not know.
 
-An error prints `{"schema_version": 1, "error": {"code": "…", "message": "…"}}` with one of the [error codes](/fita-docs/en/reference/errors/).
+An error prints `{"schema_version": 1, "error": {"code": "…", "message": "…"}}` with one of the [error codes](/en/reference/errors/).
 
 The examples come from the demo project. Long lists are cut to their first items, times, in milliseconds, are shown as 0, and the build of `fita version` is an example.
 
@@ -31,7 +31,7 @@ Lists the files it wrote.
 
 ## fita validate
 
-Problems use the codes in [Errors](/fita-docs/en/reference/errors/#problems-found-by-fita-validate).
+Problems use the codes in [Errors](/en/reference/errors/#problems-found-by-fita-validate).
 
 ```json
 {

@@ -80,6 +80,6 @@ The decisions file is plain YAML, one entry per decision, each new one at the en
 1. Each reviewer works on a branch and runs `fita review`.
 2. They commit `decisions/customers.yaml` and open a pull request.
 3. Someone else reads the diff: every decision has its records, its verdict and its note.
-4. CI runs `fita validate` and `fita run`, as in [CI](/fita-docs/en/guides/ci/).
+4. CI runs `fita validate` and `fita run`, as in [CI](/en/guides/ci/).
 
 When two branches add decisions at the same time, git may show both new blocks at the end of the file as a conflict: keep both. `fita validate` checks the result.

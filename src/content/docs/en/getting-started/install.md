@@ -55,4 +55,4 @@ fita completions powershell >> $PROFILE
 
 ## Next
 
-Run the [quickstart](/fita-docs/en/getting-started/quickstart/) to see fita work on a demo project in five minutes.
+Run the [quickstart](/en/getting-started/quickstart/) to see fita work on a demo project in five minutes.

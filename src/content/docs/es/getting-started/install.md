@@ -55,4 +55,4 @@ fita completions powershell >> $PROFILE
 
 ## Siguiente paso
 
-Sigue la [guía rápida](/fita-docs/es/getting-started/quickstart/) para ver fita en marcha con un proyecto de ejemplo en cinco minutos.
+Sigue la [guía rápida](/es/getting-started/quickstart/) para ver fita en marcha con un proyecto de ejemplo en cinco minutos.

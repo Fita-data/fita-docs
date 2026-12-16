@@ -20,7 +20,7 @@ fita review list [OPTIONS] <DOMAIN>
 |---|---|
 | `<DOMAIN>` | Domain whose queue to list, such as customers. |
 
-The [global options](/fita-docs/en/reference/cli/#global-options) work with every command.
+The [global options](/en/reference/cli/#global-options) work with every command.
 
 ## Examples
 

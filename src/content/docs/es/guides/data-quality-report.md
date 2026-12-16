@@ -51,10 +51,10 @@ fita diagnose customers --mask-personal --out report.html
 | `D_DUPLICATES` | info | Golden records con más de un registro de la misma fuente. | Duplicados dentro de un sistema: únelos también allí. |
 | `D_CROSS_SOURCE` | info | Golden records con registros en más de una fuente. | Los clientes que comparten tus sistemas. |
 | `D_NEVER_MERGE_HITS` | info | Pares que una regla `never_merge` o un rechazo mantuvieron separados. | Revisa algunos: enseñan de qué te protegen tus reglas. |
-| `D_FORMAT_ISSUES` | info | Valores con un [aviso](/fita-docs/es/reference/warnings/) de la normalización. | Mira los códigos y corrige en el origen los más frecuentes. |
+| `D_FORMAT_ISSUES` | info | Valores con un [aviso](/es/reference/warnings/) de la normalización. | Mira los códigos y corrige en el origen los más frecuentes. |
 | `D_FOREIGN` | info | Registros de un país sin pack en el proyecto. | Añade el pack si existe, o acéptalos sin comprobar. |
 | `D_STALE` | info | Registros de más de cinco años en golden records que tienen uno más reciente. | Candidatos a archivar en el origen. |
 
 ## En CI
 
-`fita diagnose customers --fail-on critical` termina con estado 3 cuando hay un hallazgo crítico, para parar un proceso con datos que no deben seguir adelante. Mira [CI](/fita-docs/es/guides/ci/).
+`fita diagnose customers --fail-on critical` termina con estado 3 cuando hay un hallazgo crítico, para parar un proceso con datos que no deben seguir adelante. Mira [CI](/es/guides/ci/).

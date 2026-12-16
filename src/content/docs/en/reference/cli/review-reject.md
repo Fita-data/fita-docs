@@ -29,7 +29,7 @@ fita review reject [OPTIONS] <ID|--left <SOURCE/ID>> <DOMAIN>
 | `--right <SOURCE/ID>` | The other record of the pair, such as crm/C-12. |
 | `--note <NOTE>` | Why, kept with the decision in the decisions file of the domain. |
 
-The [global options](/fita-docs/en/reference/cli/#global-options) work with every command.
+The [global options](/en/reference/cli/#global-options) work with every command.
 
 ## Examples
 

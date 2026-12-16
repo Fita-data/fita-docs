@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Las exportaciones casi nunca llegan limpias. Esta página cuenta qué falla con los ficheros y cómo decírselo a fita. Las claves están en la [referencia de fuentes](/fita-docs/es/reference/config/source/).
+Las exportaciones casi nunca llegan limpias. Esta página cuenta qué falla con los ficheros y cómo decírselo a fita. Las claves están en la [referencia de fuentes](/es/reference/config/source/).
 
 ## Añade un fichero
 

@@ -125,6 +125,6 @@ fita run customers && fita export customers --format dbt --out ../fita_export
 dbt build
 ```
 
-Golden record ids are [stable](/fita-docs/en/concepts/stable-ids/), so tables keyed on `master_id` keep working. A golden record that joined another one is in `master_redirect`, and the macros follow it.
+Golden record ids are [stable](/en/concepts/stable-ids/), so tables keyed on `master_id` keep working. A golden record that joined another one is in `master_redirect`, and the macros follow it.
 
 A standalone example, with no package, is in [examples/dbt](https://github.com/Fita-data/fita/tree/main/examples/dbt) of the fita repository.

@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Exports rarely arrive clean. This page covers what goes wrong with files and how to tell fita about it. The keys are in the [source reference](/fita-docs/en/reference/config/source/).
+Exports rarely arrive clean. This page covers what goes wrong with files and how to tell fita about it. The keys are in the [source reference](/en/reference/config/source/).
 
 ## Add a file
 

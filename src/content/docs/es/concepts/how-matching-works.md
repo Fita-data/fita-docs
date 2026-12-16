@@ -30,9 +30,9 @@ Cada valor se limpia según el tipo de su atributo, con los packs de país del p
 | `email` | minúsculas, sin espacios | `Pedidos@Brezal.example` → `pedidos@brezal.example` |
 | `code` | sin espacios; opcionalmente con ceros a la izquierda | `8014` → `08014` con `pad: 5` |
 
-Un valor que no pasa una comprobación guarda su forma normalizada y recibe un [aviso](/fita-docs/es/reference/warnings/), como `W_INVALID_CHECK_DIGIT` o `W_PLACEHOLDER`. Las reglas pueden pedir valores válidos con `valid(tax_id)`, para que un CIF mal tecleado o inventado nunca una dos empresas.
+Un valor que no pasa una comprobación guarda su forma normalizada y recibe un [aviso](/es/reference/warnings/), como `W_INVALID_CHECK_DIGIT` o `W_PLACEHOLDER`. Las reglas pueden pedir valores válidos con `valid(tax_id)`, para que un CIF mal tecleado o inventado nunca una dos empresas.
 
-Algunos tipos añaden partes derivadas que las reglas pueden usar, como `legal_name.core` (el nombre sin la forma jurídica), `address.postcode` o `email.domain`. Mira [packs de país](/fita-docs/es/concepts/country-packs/).
+Algunos tipos añaden partes derivadas que las reglas pueden usar, como `legal_name.core` (el nombre sin la forma jurídica), `address.postcode` o `email.domain`. Mira [packs de país](/es/concepts/country-packs/).
 
 ## Pares candidatos
 
@@ -42,7 +42,7 @@ Una clave que comparten demasiados registros, como un CIF de relleno, forma un g
 
 ## Reglas
 
-Cada par candidato se compara con las [reglas](/fita-docs/es/guides/writing-rules/) del dominio. Una regla se cumple cuando se cumplen todas sus condiciones, y entonces hace lo que dice su `action`:
+Cada par candidato se compara con las [reglas](/es/guides/writing-rules/) del dominio. Una regla se cumple cuando se cumplen todas sus condiciones, y entonces hace lo que dice su `action`:
 
 - `merge` (por defecto): los dos registros son la misma entidad. El enlace guarda el nombre de la regla y su `confidence`.
 - `review`: puede que sean la misma; decide una persona. El par va a la cola de revisión.
@@ -56,11 +56,11 @@ Las revisiones aceptadas son enlaces que siempre se cumplen; las rechazadas, res
 
 ## Elegir valores
 
-En cada grupo, fita elige el valor de cada atributo con las estrategias de [supervivencia](/fita-docs/es/guides/survivorship/) del dominio, y guarda de qué registro sale cada valor.
+En cada grupo, fita elige el valor de cada atributo con las estrategias de [supervivencia](/es/guides/survivorship/) del dominio, y guarda de qué registro sale cada valor.
 
 ## Ids
 
-Cada grupo recibe un id de golden record. Un grupo con los mismos registros que antes conserva su id, así que los ids no cambian entre ejecuciones. Mira [ids estables](/fita-docs/es/concepts/stable-ids/).
+Cada grupo recibe un id de golden record. Un grupo con los mismos registros que antes conserva su id, así que los ids no cambian entre ejecuciones. Mira [ids estables](/es/concepts/stable-ids/).
 
 ## El resultado
 

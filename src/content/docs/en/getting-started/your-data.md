@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-This page starts a project from two exports of the same customers, as they usually arrive: an Excel sheet from an ERP and a CSV file from a CRM. Download them to follow along, or use your own files: [clientes.xlsx](/fita-docs/examples/clientes.xlsx) and [crm_export.csv](/fita-docs/examples/crm_export.csv). All their data is invented.
+This page starts a project from two exports of the same customers, as they usually arrive: an Excel sheet from an ERP and a CSV file from a CRM. Download them to follow along, or use your own files: [clientes.xlsx](/examples/clientes.xlsx) and [crm_export.csv](/examples/crm_export.csv). All their data is invented.
 
 ## Start from the sheet
 
@@ -70,7 +70,7 @@ mapping:
   email: Email
 ```
 
-Change a type, rename an attribute, or map another column, then run `fita validate` to check the files. One change these files usually need: the sheet kept postcodes as numbers, so `08014` arrived as `8014`. Write `pad: 5` in the `postcode` attribute to put the zero back, as [Lost zeros](/fita-docs/en/guides/csv-and-excel/#lost-zeros) explains. The [configuration reference](/fita-docs/en/reference/config/domain/) lists every key.
+Change a type, rename an attribute, or map another column, then run `fita validate` to check the files. One change these files usually need: the sheet kept postcodes as numbers, so `08014` arrived as `8014`. Write `pad: 5` in the `postcode` attribute to put the zero back, as [Lost zeros](/en/guides/csv-and-excel/#lost-zeros) explains. The [configuration reference](/en/reference/config/domain/) lists every key.
 
 ## Add the CSV file
 
@@ -144,9 +144,9 @@ fita review accept customers 027a4902051c
 fita run customers
 ```
 
-The decision goes to `decisions/customers.yaml` and wins over the rules on every run. [Reviewing](/fita-docs/en/guides/reviewing/) explains the screen and how to share decisions in git.
+The decision goes to `decisions/customers.yaml` and wins over the rules on every run. [Reviewing](/en/guides/reviewing/) explains the screen and how to share decisions in git.
 
 ## Next
 
-- [CSV and Excel](/fita-docs/en/guides/csv-and-excel/): encodings, separators, lost zeros and sheets.
-- [Writing rules](/fita-docs/en/guides/writing-rules/): the five starter rules, and how to change them.
+- [CSV and Excel](/en/guides/csv-and-excel/): encodings, separators, lost zeros and sheets.
+- [Writing rules](/en/guides/writing-rules/): the five starter rules, and how to change them.

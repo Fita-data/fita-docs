@@ -21,7 +21,7 @@ All three rows describe the same company. The data is invented. Each record has 
 
 ## From source records to a golden record
 
-fita reads the source records, [normalizes](/fita-docs/en/concepts/how-matching-works/#normalization) them, and finds the ones that describe the same entity with your [rules](/fita-docs/en/guides/writing-rules/). For each group it picks a value for every attribute with your [survivorship](/fita-docs/en/guides/survivorship/) strategies and stores the result as a golden record.
+fita reads the source records, [normalizes](/en/concepts/how-matching-works/#normalization) them, and finds the ones that describe the same entity with your [rules](/en/guides/writing-rules/). For each group it picks a value for every attribute with your [survivorship](/en/guides/survivorship/) strategies and stores the result as a golden record.
 
 | Attribute | Value | From |
 | --- | --- | --- |
@@ -29,12 +29,12 @@ fita reads the source records, [normalizes](/fita-docs/en/concepts/how-matching-
 | `tax_id` | B34011270 | `erp/C0001` |
 | `city` | Madrid | `erp/C0001` |
 
-The golden record has an id, such as `cus_00001`, that stays the same from one run to the next: see [stable ids](/fita-docs/en/concepts/stable-ids/).
+The golden record has an id, such as `cus_00001`, that stays the same from one run to the next: see [stable ids](/en/concepts/stable-ids/).
 
 ## Every value has a source
 
-fita keeps where every value came from and which strategy chose it, and why every record is in its golden record. `fita explain` shows it, and the exports can include it. See [explainability](/fita-docs/en/concepts/explainability/).
+fita keeps where every value came from and which strategy chose it, and why every record is in its golden record. `fita explain` shows it, and the exports can include it. See [explainability](/en/concepts/explainability/).
 
 ## Your decisions win
 
-When the rules are not sure, they leave the pair to a person. Your decisions are kept in `decisions/<domain>.yaml`, a file you can review in git, and they win over the rules on every run. See [reviewing](/fita-docs/en/guides/reviewing/).
+When the rules are not sure, they leave the pair to a person. Your decisions are kept in `decisions/<domain>.yaml`, a file you can review in git, and they win over the rules on every run. See [reviewing](/en/guides/reviewing/).

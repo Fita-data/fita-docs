@@ -21,7 +21,7 @@ fita mcp [OPTIONS]
 | `--domain <DOMAIN>` | Serve only this domain; repeat it for more. All by default. |
 | `--allow-personal` | Send values of personal attributes as they are, not masked. |
 
-The [global options](/fita-docs/en/reference/cli/#global-options) work with every command.
+The [global options](/en/reference/cli/#global-options) work with every command.
 
 ## Examples
 

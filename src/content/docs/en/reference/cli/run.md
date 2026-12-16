@@ -30,7 +30,7 @@ fita run [OPTIONS] <DOMAIN>
 | `--fail-on <WHAT>` | Exit with status 3 when the run finishes with pairs waiting for review, warnings, or conflicts between rules. Repeat it for several. For CI. One of `review`, `warnings`, `conflicts`. |
 | `--source <NAME>` | Read only this source of the domain, to try something out. Repeat it for several. The result is saved as usual and says what it left out. |
 
-The [global options](/fita-docs/en/reference/cli/#global-options) work with every command.
+The [global options](/en/reference/cli/#global-options) work with every command.
 
 ## Examples
 

@@ -20,7 +20,7 @@ fita completions [OPTIONS] <SHELL>
 |---|---|
 | `<SHELL>` | Shell to write the completions for. One of `bash`, `elvish`, `fish`, `powershell`, `zsh`. |
 
-The [global options](/fita-docs/en/reference/cli/#global-options) work with every command.
+The [global options](/en/reference/cli/#global-options) work with every command.
 
 ## Examples
 

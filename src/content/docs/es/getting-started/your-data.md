@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-Esta página empieza un proyecto con dos exportaciones de los mismos clientes, tal como suelen llegar: una hoja de Excel de un ERP y un CSV de un CRM. Descárgalas para seguir los pasos, o usa tus ficheros: [clientes.xlsx](/fita-docs/examples/clientes.xlsx) y [crm_export.csv](/fita-docs/examples/crm_export.csv). Todos sus datos son inventados.
+Esta página empieza un proyecto con dos exportaciones de los mismos clientes, tal como suelen llegar: una hoja de Excel de un ERP y un CSV de un CRM. Descárgalas para seguir los pasos, o usa tus ficheros: [clientes.xlsx](/examples/clientes.xlsx) y [crm_export.csv](/examples/crm_export.csv). Todos sus datos son inventados.
 
 ## Empieza por la hoja
 
@@ -70,7 +70,7 @@ mapping:
   email: Email
 ```
 
-Cambia un tipo, renombra un atributo o asigna otra columna, y ejecuta `fita validate` para comprobar los ficheros. Un cambio que estos ficheros suelen necesitar: la hoja guardó los códigos postales como números, así que `08014` llegó como `8014`. Escribe `pad: 5` en el atributo `postcode` para devolverle el cero, como explica [Ceros perdidos](/fita-docs/es/guides/csv-and-excel/#ceros-perdidos). La [referencia de configuración](/fita-docs/es/reference/config/domain/) tiene todas las claves.
+Cambia un tipo, renombra un atributo o asigna otra columna, y ejecuta `fita validate` para comprobar los ficheros. Un cambio que estos ficheros suelen necesitar: la hoja guardó los códigos postales como números, así que `08014` llegó como `8014`. Escribe `pad: 5` en el atributo `postcode` para devolverle el cero, como explica [Ceros perdidos](/es/guides/csv-and-excel/#ceros-perdidos). La [referencia de configuración](/es/reference/config/domain/) tiene todas las claves.
 
 ## Añade el CSV
 
@@ -144,9 +144,9 @@ fita review accept customers 027a4902051c
 fita run customers
 ```
 
-La decisión se guarda en `decisions/customers.yaml` y gana a las reglas en cada ejecución. [Revisar](/fita-docs/es/guides/reviewing/) explica la pantalla y cómo compartir decisiones en git.
+La decisión se guarda en `decisions/customers.yaml` y gana a las reglas en cada ejecución. [Revisar](/es/guides/reviewing/) explica la pantalla y cómo compartir decisiones en git.
 
 ## Siguiente paso
 
-- [CSV y Excel](/fita-docs/es/guides/csv-and-excel/): codificaciones, separadores, ceros perdidos y hojas.
-- [Escribir reglas](/fita-docs/es/guides/writing-rules/): las cinco reglas iniciales y cómo cambiarlas.
+- [CSV y Excel](/es/guides/csv-and-excel/): codificaciones, separadores, ceros perdidos y hojas.
+- [Escribir reglas](/es/guides/writing-rules/): las cinco reglas iniciales y cómo cambiarlas.

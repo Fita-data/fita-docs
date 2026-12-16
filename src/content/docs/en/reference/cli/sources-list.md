@@ -14,7 +14,7 @@ List the sources of the project, with what their last run read
 fita sources list [OPTIONS]
 ```
 
-The [global options](/fita-docs/en/reference/cli/#global-options) work with every command.
+The [global options](/en/reference/cli/#global-options) work with every command.
 
 ## Examples
 

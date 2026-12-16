@@ -42,7 +42,7 @@ Léelas como frases. Una regla se cumple cuando se cumplen todas las condiciones
 
 ## Condiciones
 
-La referencia de [funciones de reglas](/fita-docs/es/reference/rule-functions/) tiene las doce. Las que más usarás:
+La referencia de [funciones de reglas](/es/reference/rule-functions/) tiene las doce. Las que más usarás:
 
 | Condición | Se cumple cuando | Úsala para |
 | --- | --- | --- |
@@ -93,7 +93,7 @@ fita explain customers --left clientes/C0001 --right crm_export/CRM-109
 Después de cambiar una regla, vuelve a ejecutar y compara:
 
 - `fita run` dice cuántos enlaces hizo cada regla y cuántos golden records salieron.
-- `fita diagnose` enseña los pares pendientes de revisión, los golden records con dos CIF válidos (`D_CONFLICTS`, que debe ser 0) y los identificadores que comparten empresas distintas. Mira el [informe de calidad](/fita-docs/es/guides/data-quality-report/).
+- `fita diagnose` enseña los pares pendientes de revisión, los golden records con dos CIF válidos (`D_CONFLICTS`, que debe ser 0) y los identificadores que comparten empresas distintas. Mira el [informe de calidad](/es/guides/data-quality-report/).
 - `fita review list` enseña lo que dejas a las personas. Si es largo, tus reglas de revisión son demasiado flojas.
 
 Para medir precisión y exhaustividad necesitas datos en los que se conozca la verdad. [fita-bench](https://github.com/Fita-data/fita-bench) los genera, con las trampas de los datos reales, y puntúa cualquier conjunto de reglas:
@@ -102,7 +102,7 @@ Para medir precisión y exhaustividad necesitas datos en los que se conozca la v
 cargo run --release -p fita-bench-run -- run --dataset small --fita "$(command -v fita)"
 ```
 
-Copia tus reglas en `projects/default/rules.yaml` de fita-bench para puntuarlas. Mira [benchmarks](/fita-docs/es/benchmarks/).
+Copia tus reglas en `projects/default/rules.yaml` de fita-bench para puntuarlas. Mira [benchmarks](/es/benchmarks/).
 
 ## Varias condiciones del mismo tipo
 

@@ -14,7 +14,7 @@ Data engineers who install and configure fita, and data stewards who review reco
 - Show output as it is, in a ```` ```text ```` block after the command. Cut long output with a `...` line, never edit it.
 - Show real looking but invented data. Never real companies, people or tax ids.
 - Use the same names as the product. Golden record, source record, domain, attribute, rule, review queue.
-- Link the first mention of a concept to its page in `concepts/`. Links are absolute, with the base: `/fita-docs/en/concepts/golden-record/`.
+- Link the first mention of a concept to its page in `concepts/`. Links are absolute, from the root of the site: `/en/concepts/golden-record/`.
 - No marketing language, no superlatives, no pricing.
 - Say what fita does today. Planned features belong in the roadmap only.
 

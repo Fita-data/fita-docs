@@ -30,7 +30,7 @@ fita explain [OPTIONS] <MASTER_ID|--left <SOURCE/ID>|--record <SOURCE/ID>> <DOMA
 | `--record <SOURCE/ID>` | One record, as source/id. |
 | `--mask-personal` | Mask the values of personal attributes, to share the explanation. |
 
-The [global options](/fita-docs/en/reference/cli/#global-options) work with every command.
+The [global options](/en/reference/cli/#global-options) work with every command.
 
 ## Examples
 

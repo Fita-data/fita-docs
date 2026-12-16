@@ -24,7 +24,7 @@ fita sources grant [OPTIONS] --engine <ENGINE> --role <NAME>
 | `--schema <NAME>` | Schema whose tables the role reads, public by default. Repeat it for several. |
 | `--table <NAME>` | Table the role reads, as table or schema.table. Repeat it for several. Without it, every table of the schemas. |
 
-The [global options](/fita-docs/en/reference/cli/#global-options) work with every command.
+The [global options](/en/reference/cli/#global-options) work with every command.
 
 ## Examples
 

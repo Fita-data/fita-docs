@@ -31,7 +31,7 @@ Links:
     valid(tax_id): A00007294 valid, A00007294 valid ✓
 ```
 
-- **Values**: each value, the record it came from and the [survivorship](/fita-docs/en/guides/survivorship/) strategy that chose it. `first_non_empty` means no strategy of the list gave a value, so the first member with one did.
+- **Values**: each value, the record it came from and the [survivorship](/en/guides/survivorship/) strategy that chose it. `first_non_empty` means no strategy of the list gave a value, so the first member with one did.
 - **Members**: the source records in the golden record, with their normalized values.
 - **Links**: the pairs that joined them, the rule of each one, and what every condition of the rule saw.
 
@@ -81,4 +81,4 @@ Each value as the source had it, what normalization made of it and whether a pac
 
 ## For scripts and agents
 
-`fita explain --output json` gives the same answers as JSON (see [JSON output](/fita-docs/en/reference/json-output/)), and the `explain` tool of [`fita mcp`](/fita-docs/en/guides/ai-agents-mcp/) lets an agent ask the same questions. Personal values are masked in both unless you ask otherwise.
+`fita explain --output json` gives the same answers as JSON (see [JSON output](/en/reference/json-output/)), and the `explain` tool of [`fita mcp`](/en/guides/ai-agents-mcp/) lets an agent ask the same questions. Personal values are masked in both unless you ask otherwise.

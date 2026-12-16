@@ -31,7 +31,7 @@ fita sources add [OPTIONS] <FILE|URL>
 | `--no-copy` | Read the file where it is instead of copying it into data/. |
 | `--yes` | Use the suggested mapping without asking. |
 
-The [global options](/fita-docs/en/reference/cli/#global-options) work with every command.
+The [global options](/en/reference/cli/#global-options) work with every command.
 
 ## Examples
 

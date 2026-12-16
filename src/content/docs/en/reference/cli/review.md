@@ -19,9 +19,9 @@ fita review [OPTIONS] <DOMAIN>
 
 | | |
 |---|---|
-| [`list`](/fita-docs/en/reference/cli/review-list/) | List the pairs waiting for review, with the values of both records |
-| [`accept`](/fita-docs/en/reference/cli/review-accept/) | Accept a pair: its two records go in the same golden record on the next run, whatever the rules say |
-| [`reject`](/fita-docs/en/reference/cli/review-reject/) | Reject a pair: its two records never go in the same golden record, not even through other records, whatever the rules say |
+| [`list`](/en/reference/cli/review-list/) | List the pairs waiting for review, with the values of both records |
+| [`accept`](/en/reference/cli/review-accept/) | Accept a pair: its two records go in the same golden record on the next run, whatever the rules say |
+| [`reject`](/en/reference/cli/review-reject/) | Reject a pair: its two records never go in the same golden record, not even through other records, whatever the rules say |
 
 ## Arguments
 
@@ -37,7 +37,7 @@ fita review [OPTIONS] <DOMAIN>
 | `--mask-personal <BOOL>` | Mask personal values; --mask-personal=false shows them from the start. m switches on screen. One of `true`, `false`. Default: `true`. |
 | `--rerun` | Run the domain when the session ends, to apply the decisions. |
 
-The [global options](/fita-docs/en/reference/cli/#global-options) work with every command.
+The [global options](/en/reference/cli/#global-options) work with every command.
 
 ## Examples
 

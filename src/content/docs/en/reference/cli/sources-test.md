@@ -27,7 +27,7 @@ fita sources test [OPTIONS] <NAME>
 | `--rows <N>` | Rows to read. Default: `500`. |
 | `--show-personal` | Show personal values as they are, not masked. |
 
-The [global options](/fita-docs/en/reference/cli/#global-options) work with every command.
+The [global options](/en/reference/cli/#global-options) work with every command.
 
 ## Examples
 

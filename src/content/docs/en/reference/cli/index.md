@@ -15,24 +15,24 @@ Master data management engine
 
 | | |
 |---|---|
-| [`fita init`](/fita-docs/en/reference/cli/init/) | Create a new project folder |
-| [`fita validate`](/fita-docs/en/reference/cli/validate/) | Check that a project is valid without running it |
-| [`fita run`](/fita-docs/en/reference/cli/run/) | Read, normalize, match and build golden records for one domain |
-| [`fita review`](/fita-docs/en/reference/cli/review/) | Review the pairs the rules left for a person, one at a time, or list, accept and reject them |
-| [`fita review list`](/fita-docs/en/reference/cli/review-list/) | List the pairs waiting for review, with the values of both records |
-| [`fita review accept`](/fita-docs/en/reference/cli/review-accept/) | Accept a pair: its two records go in the same golden record on the next run, whatever the rules say |
-| [`fita review reject`](/fita-docs/en/reference/cli/review-reject/) | Reject a pair: its two records never go in the same golden record, not even through other records, whatever the rules say |
-| [`fita export`](/fita-docs/en/reference/cli/export/) | Write the golden records of a domain as CSV, JSON, Parquet, Excel or tables for dbt |
-| [`fita explain`](/fita-docs/en/reference/cli/explain/) | Explain a golden record, a pair of records or one record, from the last run |
-| [`fita diagnose`](/fita-docs/en/reference/cli/diagnose/) | Write a data quality report of the last run: duplicates, shared bank accounts, filler tax ids, empty fields and more |
-| [`fita mcp`](/fita-docs/en/reference/cli/mcp/) | Serve the golden records of the project to AI agents over MCP (stdio, read only) |
-| [`fita sources`](/fita-docs/en/reference/cli/sources/) | Work with the sources of a project |
-| [`fita sources grant`](/fita-docs/en/reference/cli/sources-grant/) | Print the SQL that creates a read-only database role for fita. fita does not run it |
-| [`fita sources add`](/fita-docs/en/reference/cli/sources-add/) | Add a source from a file or a PostgreSQL URL, with a suggested mapping |
-| [`fita sources list`](/fita-docs/en/reference/cli/sources-list/) | List the sources of the project, with what their last run read |
-| [`fita sources test`](/fita-docs/en/reference/cli/sources-test/) | Read the first rows of a source and show what normalization makes of them, without writing anything |
-| [`fita completions`](/fita-docs/en/reference/cli/completions/) | Print the shell completion script of fita |
-| [`fita version`](/fita-docs/en/reference/cli/version/) | Print the version of fita, its build and its bundled packs |
+| [`fita init`](/en/reference/cli/init/) | Create a new project folder |
+| [`fita validate`](/en/reference/cli/validate/) | Check that a project is valid without running it |
+| [`fita run`](/en/reference/cli/run/) | Read, normalize, match and build golden records for one domain |
+| [`fita review`](/en/reference/cli/review/) | Review the pairs the rules left for a person, one at a time, or list, accept and reject them |
+| [`fita review list`](/en/reference/cli/review-list/) | List the pairs waiting for review, with the values of both records |
+| [`fita review accept`](/en/reference/cli/review-accept/) | Accept a pair: its two records go in the same golden record on the next run, whatever the rules say |
+| [`fita review reject`](/en/reference/cli/review-reject/) | Reject a pair: its two records never go in the same golden record, not even through other records, whatever the rules say |
+| [`fita export`](/en/reference/cli/export/) | Write the golden records of a domain as CSV, JSON, Parquet, Excel or tables for dbt |
+| [`fita explain`](/en/reference/cli/explain/) | Explain a golden record, a pair of records or one record, from the last run |
+| [`fita diagnose`](/en/reference/cli/diagnose/) | Write a data quality report of the last run: duplicates, shared bank accounts, filler tax ids, empty fields and more |
+| [`fita mcp`](/en/reference/cli/mcp/) | Serve the golden records of the project to AI agents over MCP (stdio, read only) |
+| [`fita sources`](/en/reference/cli/sources/) | Work with the sources of a project |
+| [`fita sources grant`](/en/reference/cli/sources-grant/) | Print the SQL that creates a read-only database role for fita. fita does not run it |
+| [`fita sources add`](/en/reference/cli/sources-add/) | Add a source from a file or a PostgreSQL URL, with a suggested mapping |
+| [`fita sources list`](/en/reference/cli/sources-list/) | List the sources of the project, with what their last run read |
+| [`fita sources test`](/en/reference/cli/sources-test/) | Read the first rows of a source and show what normalization makes of them, without writing anything |
+| [`fita completions`](/en/reference/cli/completions/) | Print the shell completion script of fita |
+| [`fita version`](/en/reference/cli/version/) | Print the version of fita, its build and its bundled packs |
 
 ## Global options
 
@@ -52,5 +52,5 @@ Master data management engine
 | `2` | Invalid use: wrong arguments or an invalid project. |
 | `3` | The command finished, but found what `--fail-on` asked to fail on. |
 
-Every error has a stable code: see [errors](/fita-docs/en/reference/errors/).
+Every error has a stable code: see [errors](/en/reference/errors/).
 

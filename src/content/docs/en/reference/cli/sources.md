@@ -18,12 +18,12 @@ fita sources [OPTIONS] <COMMAND>
 
 | | |
 |---|---|
-| [`grant`](/fita-docs/en/reference/cli/sources-grant/) | Print the SQL that creates a read-only database role for fita. fita does not run it |
-| [`add`](/fita-docs/en/reference/cli/sources-add/) | Add a source from a file or a PostgreSQL URL, with a suggested mapping |
-| [`list`](/fita-docs/en/reference/cli/sources-list/) | List the sources of the project, with what their last run read |
-| [`test`](/fita-docs/en/reference/cli/sources-test/) | Read the first rows of a source and show what normalization makes of them, without writing anything |
+| [`grant`](/en/reference/cli/sources-grant/) | Print the SQL that creates a read-only database role for fita. fita does not run it |
+| [`add`](/en/reference/cli/sources-add/) | Add a source from a file or a PostgreSQL URL, with a suggested mapping |
+| [`list`](/en/reference/cli/sources-list/) | List the sources of the project, with what their last run read |
+| [`test`](/en/reference/cli/sources-test/) | Read the first rows of a source and show what normalization makes of them, without writing anything |
 
-The [global options](/fita-docs/en/reference/cli/#global-options) work with every command.
+The [global options](/en/reference/cli/#global-options) work with every command.
 
 ## Examples
 

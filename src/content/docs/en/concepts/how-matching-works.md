@@ -30,9 +30,9 @@ Each value is cleaned according to the type of its attribute, with the country p
 | `email` | lower case, trimmed | `Pedidos@Brezal.example` → `pedidos@brezal.example` |
 | `code` | trimmed; optionally padded with zeros | `8014` → `08014` with `pad: 5` |
 
-A value that fails a check keeps its normalized form and gets a [warning](/fita-docs/en/reference/warnings/), such as `W_INVALID_CHECK_DIGIT` or `W_PLACEHOLDER`. Rules can ask for valid values with `valid(tax_id)`, so a mistyped or made up tax id never joins two companies.
+A value that fails a check keeps its normalized form and gets a [warning](/en/reference/warnings/), such as `W_INVALID_CHECK_DIGIT` or `W_PLACEHOLDER`. Rules can ask for valid values with `valid(tax_id)`, so a mistyped or made up tax id never joins two companies.
 
-Some types add derived parts that rules can use, such as `legal_name.core` (the name without its legal form), `address.postcode` or `email.domain`. See [country packs](/fita-docs/en/concepts/country-packs/).
+Some types add derived parts that rules can use, such as `legal_name.core` (the name without its legal form), `address.postcode` or `email.domain`. See [country packs](/en/concepts/country-packs/).
 
 ## Candidate pairs
 
@@ -42,7 +42,7 @@ A key that too many records share, such as a placeholder tax id, makes a group l
 
 ## Rules
 
-Every candidate pair is checked against the [rules](/fita-docs/en/guides/writing-rules/) of the domain. A rule holds when all its conditions hold, and then does what its `action` says:
+Every candidate pair is checked against the [rules](/en/guides/writing-rules/) of the domain. A rule holds when all its conditions hold, and then does what its `action` says:
 
 - `merge` (the default): the two records are the same entity. The link keeps the rule's name and its `confidence`.
 - `review`: they might be the same; a person decides. The pair goes to the review queue.
@@ -56,11 +56,11 @@ Accepted reviews are links that always hold; rejected ones are constraints. Both
 
 ## Choosing values
 
-For each group, fita picks the value of every attribute with the [survivorship](/fita-docs/en/guides/survivorship/) strategies of the domain, and keeps which record each value came from.
+For each group, fita picks the value of every attribute with the [survivorship](/en/guides/survivorship/) strategies of the domain, and keeps which record each value came from.
 
 ## Ids
 
-Each group gets a golden record id. A group that has the same records as before keeps its id, so ids stay the same from one run to the next. See [stable ids](/fita-docs/en/concepts/stable-ids/).
+Each group gets a golden record id. A group that has the same records as before keeps its id, so ids stay the same from one run to the next. See [stable ids](/en/concepts/stable-ids/).
 
 ## The result
 

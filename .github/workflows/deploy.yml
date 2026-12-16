@@ -1,8 +1,9 @@
 name: Deploy
 
 # Builds the site and publishes it on GitHub Pages, at
-# https://fita-data.github.io/fita-docs/ (site and base in astro.config.mjs).
-# Pages must be set to "GitHub Actions" in the repository settings.
+# https://docs.gathered.so/ (`site` in astro.config.mjs).
+# Pages must be set to "GitHub Actions" in the repository settings, with the
+# custom domain docs.gathered.so and "Enforce HTTPS".
 
 on:
   push:

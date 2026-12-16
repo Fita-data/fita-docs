@@ -22,7 +22,7 @@ jobs:
           args: >-
             --no-progress
             --scheme https --scheme http
-            --base-url https://fita-data.github.io
+            --base-url https://docs.gathered.so
             --exclude '^https://github\.com/Fita-data/[^/]+/edit/'
             'src/content/docs/**/*.md'
             'src/content/docs/**/*.mdx'
