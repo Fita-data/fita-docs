@@ -27,8 +27,12 @@ Run these before pushing a branch. CI runs the same.
 ```sh
 npm ci
 npm run build
-npm run check-links
+FITA=path/to/fita npm run check-snippets
 ```
+
+## Country packs
+
+Rules for a country's tax ids, company names, addresses and phones live in [fita-packs](https://github.com/Fita-data/fita-packs), which explains how to add a country. Open an issue there with the Country pack form first, so two people do not write the same pack.
 
 ## Pull requests
 

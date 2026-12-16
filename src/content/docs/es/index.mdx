@@ -1,19 +1,37 @@
 ---
-title: Documentación de Fita
-description: Instala, configura y ejecuta Fita, un motor de gestión de datos maestros de código abierto.
+title: fita
+description: Resolución de entidades explicable y golden records para datos de clientes y proveedores desordenados.
 template: splash
 hero:
-  tagline: Construye un golden record por cliente y proveedor a partir de los sistemas que ya tienes, con el origen de cada valor.
+  tagline: Encuentra los registros que son el mismo cliente o proveedor en tus sistemas, construye un golden record de cada uno y mira por qué.
   actions:
-    - text: Lee los conceptos
-      link: /es/concepts/golden-record/
+    - text: Primeros pasos
+      link: /fita-docs/es/getting-started/quickstart/
       icon: right-arrow
-    - text: Ver en GitHub
+    - text: Instalar
+      link: /fita-docs/es/getting-started/install/
+      variant: minimal
+    - text: GitHub
       link: https://github.com/Fita-data/fita
       icon: external
       variant: minimal
 ---
 
-Fita lee registros de tus bases de datos, ficheros y aplicaciones, encuentra los que describen la misma entidad y construye un [golden record](/es/concepts/golden-record/) para cada una. Puedes seguir cada valor hasta el source record del que salió.
+import { Card, CardGrid } from '@astrojs/starlight/components';
 
-Fita está en desarrollo temprano. Habrá cambios incompatibles hasta la v1.0.
+<CardGrid>
+	<Card title="De un Excel en cinco minutos" icon="document">
+		`fita init --from clientes.xlsx` lee tu hoja, propone qué es cada columna y escribe reglas iniciales. Un solo binario, sin servidor, y nada sale de tu equipo.
+	</Card>
+	<Card title="Cada decisión, explicada" icon="magnifier">
+		`fita explain` dice de qué registro viene cada valor y qué regla unió cada par, condición a condición.
+	</Card>
+	<Card title="Una fusión errónea es peor que un duplicado" icon="warning">
+		Dos CIF válidos y distintos nunca se unen, ni siquiera a través de una cadena de enlaces. Los pares dudosos los decide una persona.
+	</Card>
+	<Card title="Ids que no cambian" icon="seti:lock">
+		Los ids de los golden records se mantienen entre ejecuciones: puedes guardarlos en dbt, en tu ERP o en un correo.
+	</Card>
+</CardGrid>
+
+fita 0.1 es una herramienta de línea de comandos con licencia Apache 2.0. Mira [qué hace hoy](/fita-docs/es/roadmap/) y [cómo se compara](/fita-docs/es/comparison/).

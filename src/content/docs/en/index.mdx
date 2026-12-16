@@ -1,19 +1,37 @@
 ---
-title: Fita documentation
-description: Install, configure and run Fita, an open source master data management engine.
+title: fita
+description: Explainable entity resolution and golden records for messy customer and supplier data.
 template: splash
 hero:
-  tagline: Build one golden record per customer and supplier from the systems you already have, with the source of every value.
+  tagline: Find the records that are the same customer or supplier across your systems, build one golden record for each, and see why.
   actions:
-    - text: Read the concepts
-      link: /en/concepts/golden-record/
+    - text: Quickstart
+      link: /fita-docs/en/getting-started/quickstart/
       icon: right-arrow
-    - text: View on GitHub
+    - text: Install
+      link: /fita-docs/en/getting-started/install/
+      variant: minimal
+    - text: GitHub
       link: https://github.com/Fita-data/fita
       icon: external
       variant: minimal
 ---
 
-Fita reads records from your databases, files and applications, finds the ones that describe the same entity and builds a [golden record](/en/concepts/golden-record/) for each one. You can trace every value back to the source record it came from.
+import { Card, CardGrid } from '@astrojs/starlight/components';
 
-Fita is in early development. Expect breaking changes until v1.0.
+<CardGrid>
+	<Card title="From Excel in five minutes" icon="document">
+		`fita init --from clientes.xlsx` reads your sheet, suggests what each column is and writes starter rules. One binary, no server, nothing leaves your machine.
+	</Card>
+	<Card title="Every decision explained" icon="magnifier">
+		`fita explain` shows which record each value came from, and which rule joined each pair, condition by condition.
+	</Card>
+	<Card title="Wrong merges are worse than duplicates" icon="warning">
+		Two valid and different tax ids are never joined, not even through a chain of links. Uncertain pairs go to a person.
+	</Card>
+	<Card title="Ids that stay" icon="seti:lock">
+		Golden record ids survive new runs, so you can store them in dbt, your ERP or an email.
+	</Card>
+</CardGrid>
+
+fita 0.1 is a command line tool, Apache 2.0. See [what works today](/fita-docs/en/roadmap/) and [how it compares](/fita-docs/en/comparison/).

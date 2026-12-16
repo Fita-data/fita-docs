@@ -5,14 +5,46 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
+env:
+  # The fita release the pages and the generated reference describe.
+  FITA_VERSION: 0.1.0
+
 jobs:
   build:
+    # astro build also checks every internal link, with starlight-links-validator.
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
           cache: npm
       - run: npm ci
       - run: npm run build
+      - name: Accessibility, light and dark
+        run: |
+          npx playwright install --with-deps chromium
+          npm run check-a11y
+
+  snippets:
+    # Runs the ```sh run blocks of every page with the released fita.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - name: Install fita
+        run: |
+          curl -LsSf "https://github.com/Fita-data/fita/releases/download/v${FITA_VERSION}/fita-installer.sh" | sh
+          echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
+      - run: fita --version
+      - run: npm run check-snippets
+      - name: The generated reference is current
+        run: |
+          git clone --depth 1 --branch "v${FITA_VERSION}" https://github.com/Fita-data/fita "$RUNNER_TEMP/fita"
+          node scripts/gen-reference.mjs --repo "$RUNNER_TEMP/fita" --fita "$(command -v fita)"
+          git diff --exit-code -- src/content/docs/en/reference

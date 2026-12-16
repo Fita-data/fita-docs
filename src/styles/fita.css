@@ -1,0 +1,51 @@
+/* fita brand on Starlight: the palette "Tinta y salvia" of the fita report
+   and Sora, served from this site (SIL Open Font License, src/fonts/OFL.txt). */
+
+@font-face {
+  font-family: 'Sora';
+  src: url('../fonts/sora-latin.woff2') format('woff2');
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --sl-font: 'Sora', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --sl-text-h1: 2.25rem;
+}
+
+/* Dark, derived from the dark band of the brand (#243554). */
+:root {
+  --sl-color-accent-low: #2b4a34;
+  --sl-color-accent: #8cc49a;
+  --sl-color-accent-high: #d8eedd;
+  --sl-color-white: #f9fafc;
+  --sl-color-gray-1: #e3e8f0;
+  --sl-color-gray-2: #bac5d8;
+  --sl-color-gray-3: #93a1bb;
+  --sl-color-gray-4: #5a6a88;
+  --sl-color-gray-5: #2e3d5c;
+  --sl-color-gray-6: #1c2740;
+  --sl-color-black: #151e30;
+}
+
+/* Light, the brand as printed: ink on paper, sage for what is right. */
+:root[data-theme='light'] {
+  --sl-color-accent-low: #dce0e6;
+  --sl-color-accent: #243554;
+  --sl-color-accent-high: #1c222c;
+  --sl-color-white: #1c222c;
+  --sl-color-gray-1: #1c222c;
+  --sl-color-gray-2: #353c48;
+  --sl-color-gray-3: #565b64;
+  --sl-color-gray-4: #8a9099;
+  --sl-color-gray-5: #d1d4db;
+  --sl-color-gray-6: #f0f3f7;
+  --sl-color-gray-7: #f9fafc;
+  --sl-color-black: #ffffff;
+}
+
+/* Numbers line up in tables of results. */
+table {
+  font-variant-numeric: tabular-nums;
+}
